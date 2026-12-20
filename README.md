@@ -1,4 +1,3 @@
-# project-11-qrng-audit
 # Project 11: True Quantum Random Number Generator (QRNG)
 
 An 8-qubit Hadamard superposition QRNG pipeline built with Qiskit, featuring asymmetric readout-noise simulation, Von Neumann debiasing, and statistical verification against a classical PRNG baseline.
