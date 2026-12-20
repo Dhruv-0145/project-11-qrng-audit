@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+cloud_capture_tmp/
+outputs/
+*.json
+!examples/sample_qrng_capture.json
