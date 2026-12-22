@@ -40,3 +40,5 @@ Charts are saved to outputs/qrng_hardware_audit.png and outputs/qrng_bit_frequen
 
 ## Privacy & Data Hygiene
 Full raw hardware capture JSON files, backend identifiers, timestamps, and job IDs are intentionally excluded from version control (via `.gitignore`) for privacy hygiene. Only the minimal sanitized schema fixture (`examples/sample_qrng_capture.json`) is committed. Audited metrics, terminal captures, and charts are documented in the accompanying presentation deck.
+
+Utilised Google Gemini for refining the presentation and code.
